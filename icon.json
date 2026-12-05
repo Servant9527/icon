@@ -11524,6 +11524,70 @@
     {
       "name": "Landing-rect-v1",
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect.png?v=1"
+    },
+    {
+      "name": "Fallback-rect-green-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-green.png?v=1"
+    },
+    {
+      "name": "Direct-rect-green-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect-green.png?v=1"
+    },
+    {
+      "name": "Transit-rect-green-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit-rect-green.png?v=1"
+    },
+    {
+      "name": "Landing-rect-green-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-green.png?v=1"
+    },
+    {
+      "name": "Fallback-rect-blue-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-blue.png?v=1"
+    },
+    {
+      "name": "Direct-rect-blue-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect-blue.png?v=1"
+    },
+    {
+      "name": "Transit-rect-blue-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit-rect-blue.png?v=1"
+    },
+    {
+      "name": "Landing-rect-blue-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-blue.png?v=1"
+    },
+    {
+      "name": "Fallback-rect-purple-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-purple.png?v=1"
+    },
+    {
+      "name": "Direct-rect-purple-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect-purple.png?v=1"
+    },
+    {
+      "name": "Transit-rect-purple-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit-rect-purple.png?v=1"
+    },
+    {
+      "name": "Landing-rect-purple-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-purple.png?v=1"
+    },
+    {
+      "name": "Fallback-rect-orange-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-orange.png?v=1"
+    },
+    {
+      "name": "Direct-rect-orange-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect-orange.png?v=1"
+    },
+    {
+      "name": "Transit-rect-orange-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit-rect-orange.png?v=1"
+    },
+    {
+      "name": "Landing-rect-orange-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-orange.png?v=1"
     }
   ]
 }
