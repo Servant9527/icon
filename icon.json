@@ -11510,20 +11510,20 @@
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/China_Mainland-rect.png?v=1"
     },
     {
-      "name": "Fallback-rect-v2",
-      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect.png?v=2"
+      "name": "Fallback-rect-color-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-color.png?v=1"
     },
     {
-      "name": "Direct-rect-v2",
-      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect.png?v=2"
+      "name": "Direct-rect-color-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect-color.png?v=1"
     },
     {
-      "name": "Transit-rect-v2",
-      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit-rect.png?v=2"
+      "name": "Transit-rect-color-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit-rect-color.png?v=1"
     },
     {
-      "name": "Landing-rect-v2",
-      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect.png?v=2"
+      "name": "Landing-rect-color-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-color.png?v=1"
     }
   ]
 }
