@@ -11508,6 +11508,22 @@
     {
       "name": "China_Mainland-rect-v1",
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/China_Mainland-rect.png?v=1"
+    },
+    {
+      "name": "Fallback-rect-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect.png?v=1"
+    },
+    {
+      "name": "Direct-rect-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect.png?v=1"
+    },
+    {
+      "name": "Transit-rect-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit-rect.png?v=1"
+    },
+    {
+      "name": "Landing-rect-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect.png?v=1"
     }
   ]
 }
