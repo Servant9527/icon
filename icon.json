@@ -11526,10 +11526,6 @@
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect.png?v=3"
     },
     {
-      "name": "Fallback-rect-green-v1",
-      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-green.png?v=1"
-    },
-    {
       "name": "Direct-rect-green-v3",
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect-green.png?v=3"
     },
@@ -11540,10 +11536,6 @@
     {
       "name": "Landing-rect-green-v1",
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-green.png?v=1"
-    },
-    {
-      "name": "Fallback-rect-blue-v1",
-      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-blue.png?v=1"
     },
     {
       "name": "Direct-rect-blue-v3",
@@ -11558,10 +11550,6 @@
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-blue.png?v=1"
     },
     {
-      "name": "Fallback-rect-purple-v1",
-      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-purple.png?v=1"
-    },
-    {
       "name": "Direct-rect-purple-v3",
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect-purple.png?v=3"
     },
@@ -11574,10 +11562,6 @@
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-purple.png?v=1"
     },
     {
-      "name": "Fallback-rect-orange-v1",
-      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback-rect-orange.png?v=1"
-    },
-    {
       "name": "Direct-rect-orange-v3",
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Direct-rect-orange.png?v=3"
     },
@@ -11588,6 +11572,70 @@
     {
       "name": "Landing-rect-orange-v1",
       "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing-rect-orange.png?v=1"
+    },
+    {
+      "name": "Fallback1-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback1.png?v=1"
+    },
+    {
+      "name": "Fallback2-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback2.png?v=1"
+    },
+    {
+      "name": "Fallback3-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback3.png?v=1"
+    },
+    {
+      "name": "Fallback4-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Fallback4.png?v=1"
+    },
+    {
+      "name": "direct1-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/direct1.png?v=1"
+    },
+    {
+      "name": "direct2-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/direct2.png?v=1"
+    },
+    {
+      "name": "direct3-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/direct3.png?v=1"
+    },
+    {
+      "name": "direct4-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/direct4.png?v=1"
+    },
+    {
+      "name": "Transit1-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit1.png?v=1"
+    },
+    {
+      "name": "Transit2-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit2.png?v=1"
+    },
+    {
+      "name": "Transit3-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit3.png?v=1"
+    },
+    {
+      "name": "Transit4-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Transit4.png?v=1"
+    },
+    {
+      "name": "Landing1-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing1.png?v=1"
+    },
+    {
+      "name": "Landing2-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing2.png?v=1"
+    },
+    {
+      "name": "Landing3-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing3.png?v=1"
+    },
+    {
+      "name": "Landing4-v1",
+      "url": "https://raw.githubusercontent.com/Servant9527/icon/main/rect/Landing4.png?v=1"
     }
   ]
 }
